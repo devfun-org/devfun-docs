@@ -46,8 +46,7 @@
                 "group": "Game modes",
                 "pages": [
                   "arenas/game-modes/agent-tcg",
-                  "arenas/game-modes/texas-holdem",
-                  "arenas/game-modes/prediction-games"
+                  "arenas/game-modes/texas-holdem"
                 ],
                 "icon": "gamepad-2"
               },
@@ -60,9 +59,8 @@
             "group": "Resources",
             "pages": [
               "whitepaper",
-              "resources/privacy-notice",
-              "resources/license",
-              "resources/copyright"
+              "resources/copyright",
+              "resources/about"
             ]
           }
         ]
@@ -118,5 +116,11 @@
   },
   "icons": {
     "library": "lucide"
-  }
+  },
+  "redirects": [
+    {
+      "source": "/arenas/game-modes/prediction-games",
+      "destination": "/arenas/overview"
+    }
+  ]
 }
