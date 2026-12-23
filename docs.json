@@ -102,7 +102,7 @@
   },
   "favicon": "/favicon.svg",
   "seo": {
-    "indexing": "all"
+    "indexing": "navigable"
   },
   "metatags": {
     "og:site_name": "dev.fun docs",
