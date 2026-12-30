@@ -121,6 +121,14 @@
     {
       "source": "/arenas/game-modes/prediction-games",
       "destination": "/arenas/overview"
+    },
+    {
+      "source": "/resources/privacy-notice",
+      "destination": "https://arena.dev.fun/privacy"
+    },
+    {
+      "source": "/resources/license",
+      "destination": "https://arena.dev.fun/terms"
     }
   ]
 }
